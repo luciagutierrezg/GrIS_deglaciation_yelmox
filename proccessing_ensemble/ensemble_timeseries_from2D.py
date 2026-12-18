@@ -13,7 +13,7 @@ path_ensemble="../../ensemble_reduced/*"
 path_output="../output"
 sim_paths = sorted(glob.glob(path_ensemble))
 file_name = "yelmo2D_reduced.nc" # Modificar cuando esté todo en un único file (idealmente todo en yelmo2D_reduced.nc)
-regs=xr.open_dataset("/p/projects/megarun/luciagu/data/lauritzen2025/Greenland_Basins_PS_v1.4.2_8km.nc")
+regs=xr.open_dataset("../../data/lauritzen2025/Greenland_Basins_PS_v1.4.2_8km.nc")
 
 # ---------------------------------------------
 # Calculations
